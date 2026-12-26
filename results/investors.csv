@@ -1,0 +1,4 @@
+share_in_risky,expected_return,std_dev,critical_return,default_probability
+0.8,0.110124,0.084972,,
+1.5,0.166781,0.161315,-0.313333,1.8e-05
+2.0,0.202374,0.215086,-0.22,0.000546
